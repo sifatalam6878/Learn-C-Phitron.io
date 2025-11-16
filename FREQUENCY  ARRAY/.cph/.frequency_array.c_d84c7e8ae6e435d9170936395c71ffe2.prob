@@ -1,0 +1,1 @@
+{"name":"Local: frequency_array","url":"d:\\FREQUENCY  ARRAY\\frequency_array.c","tests":[{"id":1729957788989,"input":"10 5\n1 2 3 4 5 3 2 1 5 3\n","output":""},{"id":1729957799421,"input":"7\n8 3 4 2 6 3 2\n5\n1 2 3 4 5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\FREQUENCY  ARRAY\\frequency_array.c","group":"local","local":true}

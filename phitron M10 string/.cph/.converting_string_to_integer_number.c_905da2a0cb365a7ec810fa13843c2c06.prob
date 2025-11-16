@@ -1,0 +1,1 @@
+{"name":"Local: converting_string_to_integer_number","url":"d:\\phitron M10 string\\converting_string_to_integer_number.c","tests":[{"id":1729519241758,"input":"5\n12345","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\phitron M10 string\\converting_string_to_integer_number.c","group":"local","local":true}

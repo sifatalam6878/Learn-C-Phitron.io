@@ -1,0 +1,1 @@
+{"name":"Local: deleting_an_element_array_m9_","url":"d:\\phitron.io_ Array\\deleting_an_element_array_m9_.c","tests":[{"id":1729429840073,"input":"5\n5 7 9 2 1\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\phitron.io_ Array\\deleting_an_element_array_m9_.c","group":"local","local":true}

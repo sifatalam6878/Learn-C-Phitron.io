@@ -1,0 +1,1 @@
+{"name":"Local: string_input_and_output","url":"d:\\phitron M10 string\\string_input_and_output.c","tests":[{"id":1729485604833,"input":"apple is swwet","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\phitron M10 string\\string_input_and_output.c","group":"local","local":true}

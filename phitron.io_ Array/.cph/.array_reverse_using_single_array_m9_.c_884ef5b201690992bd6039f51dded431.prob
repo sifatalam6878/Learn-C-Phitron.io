@@ -1,0 +1,1 @@
+{"name":"Local: array_reverse_using_single_array_m9_","url":"d:\\phitron.io_ Array\\array_reverse_using_single_array_m9_.c","tests":[{"id":1729440669770,"input":"6\n5 3 9 2 5 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\phitron.io_ Array\\array_reverse_using_single_array_m9_.c","group":"local","local":true}

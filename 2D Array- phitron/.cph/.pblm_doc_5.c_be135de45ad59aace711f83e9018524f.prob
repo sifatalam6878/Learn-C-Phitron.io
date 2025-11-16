@@ -1,0 +1,1 @@
+{"name":"Local: pblm_doc_5","url":"d:\\2D Array- phitron\\pblm_doc_5.c","tests":[{"id":1730273546016,"input":"3\nabc\n5\napple\n7\nabbgaab\n\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\2D Array- phitron\\pblm_doc_5.c","group":"local","local":true}

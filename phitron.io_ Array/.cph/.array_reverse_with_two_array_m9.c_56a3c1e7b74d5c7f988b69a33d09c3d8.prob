@@ -1,0 +1,1 @@
+{"name":"Local: array_reverse_with_two_array_m9","url":"d:\\phitron.io_ Array\\array_reverse_with_two_array_m9.c","tests":[{"id":1729438111811,"input":"5\n9 6 3 1 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\phitron.io_ Array\\array_reverse_with_two_array_m9.c","group":"local","local":true}

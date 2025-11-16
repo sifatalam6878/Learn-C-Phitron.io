@@ -1,0 +1,29 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<string.h>
+#include<math.h>
+#include<ctype.h>
+#include<stdbool.h>
+#include<limits.h>
+#include<float.h>
+#include<time.h>
+
+
+void recursion(int n){
+    if(n<=0){
+     return;
+    }
+
+    printf("I love Recursion\n");
+
+     recursion(n-1);
+}
+
+int main(){
+    int n;
+    scanf("%d",&n);
+
+    recursion(n);
+
+    return 0;
+}
